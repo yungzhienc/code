@@ -5,6 +5,7 @@ import time
 from pathlib import Path
 
 OUT_DIR = Path.home() / "pi3_vids"
+#meow
 CAM_INDEX = 0  # change if needed (0 is typical)
 
 def start_h264_recording(out_path: Path) -> subprocess.Popen:
